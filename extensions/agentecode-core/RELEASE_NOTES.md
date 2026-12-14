@@ -2,6 +2,14 @@
 
 Uma seção por versão, da mais nova para a mais antiga. O título de cada seção precisa ter o formato `## vX.Y.Z - data`.
 
+## v1.0.34 - 14/12/2026
+
+You can now switch between Claude accounts from the status bar.
+
+- **Account switcher:** when you have more than one account, the status bar shows the active one with its own icon. Click it to pick another. Run Add Claude Account to create one: you choose a name, an icon and a folder, and each account keeps its own login and history in that folder.
+- **How switching works:** the IDE points Claude Code at the folder of the chosen account and asks you to reload the window. An account that has not signed in yet is marked, and you sign in once from the Claude panel.
+- **Usage limits per account:** the 5h and 7d numbers in the status bar now come from the active account, instead of showing the other one's.
+
 ## v1.0.33 - 24/11/2026
 
 The branch name now shows up when you open a subfolder of a Git repository.

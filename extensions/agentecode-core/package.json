@@ -2,7 +2,7 @@
   "name": "agentecode-core",
   "displayName": "AgenteCode Core",
   "description": "%description%",
-  "version": "1.0.33",
+  "version": "1.0.34",
   "publisher": "agentecode",
   "license": "MIT",
   "icon": "media/icon.png",
