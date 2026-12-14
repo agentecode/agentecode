@@ -98,5 +98,24 @@ module.exports = {
 	'{0} file(s) rewound to before this response.': '{0} arquivo(s) voltaram para antes desta resposta.',
 	'There is no file rewind to undo.': 'Não há nenhuma volta de arquivos para desfazer.',
 	'Undone with {0} failure(s) (see the developer console).': 'Desfeito com {0} falha(s) (veja o console do desenvolvedor).',
-	'Rewind undone: {0} file(s) are back as before.': 'Volta desfeita: {0} arquivo(s) estão como antes.'
+	'Rewind undone: {0} file(s) are back as before.': 'Volta desfeita: {0} arquivo(s) estão como antes.',
+
+	// lib/accountsView.js
+	'Claude account': 'Conta do Claude',
+	'Claude account: {0}. Click to switch.': 'Conta do Claude: {0}. Clique para trocar.',
+	'Reload Window': 'Recarregar a janela',
+	'Claude account switched to {0}. Reload the window so Claude Code uses it.': 'Conta do Claude trocada para {0}. Recarregue a janela para o Claude Code usá-la.',
+	'Claude account switched to {0}, which is not signed in yet. Reload the window, open Claude Code and sign in.': 'Conta do Claude trocada para {0}, que ainda não fez login. Recarregue a janela, abra o Claude Code e entre.',
+	'Choose an icon for the account': 'Escolha um ícone para a conta',
+	'active': 'ativa',
+	'not signed in': 'sem login',
+	'Add account...': 'Adicionar conta...',
+	'Switch Claude account': 'Trocar de conta do Claude',
+	'Name for the account you already use (default folder)': 'Nome da conta que você já usa (pasta padrão)',
+	'Name of the new account': 'Nome da conta nova',
+	'Enter a name': 'Digite um nome',
+	'An account with this name already exists': 'Já existe uma conta com esse nome',
+	'Folder for this account (login and history stay there)': 'Pasta desta conta (login e histórico ficam nela)',
+	'Account {0} added. Switch to it now?': 'Conta {0} adicionada. Trocar para ela agora?',
+	'Switch': 'Trocar'
 };

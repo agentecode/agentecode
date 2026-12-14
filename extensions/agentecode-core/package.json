@@ -16,6 +16,8 @@
     "onStartupFinished",
     "onCommand:agentecode.exportSessionToMarkdown",
     "onCommand:agentecode.undoLastRewind",
+    "onCommand:agentecode.accounts.switch",
+    "onCommand:agentecode.accounts.add",
     "onCommand:agentecode.showReleaseNotes",
     "onCommand:agentecode.usage.history",
     "onCommand:agentecode.sync.menu",
@@ -54,6 +56,18 @@
         "command": "agentecode.undoLastRewind",
         "title": "%command.undoLastRewind.title%",
         "category": "AgenteCode"
+      },
+      {
+        "command": "agentecode.accounts.switch",
+        "title": "%command.accounts.switch.title%",
+        "category": "AgenteCode",
+        "icon": "$(account)"
+      },
+      {
+        "command": "agentecode.accounts.add",
+        "title": "%command.accounts.add.title%",
+        "category": "AgenteCode",
+        "icon": "$(add)"
       },
       {
         "command": "agentecode.sessions.refresh",
@@ -290,6 +304,21 @@
             "%config.language.pt-BR%"
           ],
           "description": "%config.language.description%"
+        },
+        "agentecode.accounts": {
+          "type": "array",
+          "default": [],
+          "scope": "machine",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": { "type": "string" },
+              "icon": { "type": "string" },
+              "configDir": { "type": "string" }
+            },
+            "required": ["name"]
+          },
+          "description": "%config.accounts.description%"
         },
         "agentecode.export.includeToolResults": {
           "type": "boolean",

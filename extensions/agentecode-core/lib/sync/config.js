@@ -37,6 +37,7 @@ const MAX_BACKUPS_TO_KEEP = 10;
 /** Configuracoes excluidas por padrao (segredos e caminhos locais). */
 const EXCLUDED_SETTINGS_DEFAULT = [
 	'claudeCode.environmentVariables',
+	'agentecode.accounts',
 	'claudeCode.claudeProcessWrapper',
 	'claudeUsageBar.limitsSnapshotPath',
 	'git.path',

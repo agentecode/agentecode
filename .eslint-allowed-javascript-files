@@ -229,3 +229,6 @@ extensions/agentecode-core/test/turnWatcher.test.js
 extensions/agentecode-core/test/terminalChanges.test.js
 extensions/agentecode-core/lib/sensitivePaths.js
 extensions/agentecode-core/test/sensitivePaths.test.js
+extensions/agentecode-core/lib/accounts.js
+extensions/agentecode-core/lib/accountsView.js
+extensions/agentecode-core/test/accounts.test.js

@@ -13,6 +13,7 @@ const { registerSync } = require('./lib/sync/index');
 const { registerUsageHistory } = require('./lib/usageHistoryView');
 const { registerReviewView } = require('./lib/reviewView');
 const { registerDoneHook } = require('./lib/doneHook');
+const { registerAccounts } = require('./lib/accountsView');
 const { resolveLanguage, setLanguage } = require('./lib/i18n');
 
 /** @param {import('vscode').ExtensionContext} context */
@@ -28,6 +29,8 @@ function activate(context) {
 			applyLanguage();
 		}
 	}));
+	// Antes do medidor de uso: ele le CLAUDE_CONFIG_DIR do ambiente, que a conta ativa define.
+	registerAccounts(context);
 	registerExport(context);
 	registerSessionsView(context);
 	registerReleaseNotes(context);

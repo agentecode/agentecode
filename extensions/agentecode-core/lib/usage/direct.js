@@ -23,7 +23,13 @@ const REQUEST_TIMEOUT_MS = 15_000;
 // Token que vence em menos que isso é tratado como vencido: o Claude Code renova sozinho.
 const EXPIRY_SKEW_MS = 5 * 60_000;
 
-const storeDir = () => path.join(os.homedir(), '.claude-usage-statusbar');
+// Cada conta (CLAUDE_CONFIG_DIR) tem o próprio cache: os limites de uma não podem aparecer na barra da outra.
+const storeDir = () => {
+  const base = path.join(os.homedir(), '.claude-usage-statusbar');
+  const dir = process.env.CLAUDE_CONFIG_DIR;
+  if (!dir || path.resolve(dir).toLowerCase() === path.join(os.homedir(), '.claude').toLowerCase()) return base;
+  return path.join(base, `acct-${crypto.createHash('sha256').update(path.resolve(dir).toLowerCase()).digest('hex').slice(0, 8)}`);
+};
 const storeFile = dir => path.join(dir, 'usage.json');
 
 const emptyStore = () => ({ v: 1, limits: null, nextPollAt: 0, failures: 0, lastError: null });
